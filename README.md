@@ -87,4 +87,4 @@ All KPIs are **dynamic** and respond to filters such as year, month, country, an
 ## Usage
 1. Clone the repository:
 ```bash
-git clone https://github.com/<your-username>/Sales-Data-Warehouse-for-Electronics-Pipeline.git
+git clone https://github.com/IlhamBouatioui15/Sales-Data-Warehouse-for-Electronics-Pipeline.git
